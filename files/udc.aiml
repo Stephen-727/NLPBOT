@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml>
+  <category>
+    <pattern>Tugas uts nlp</pattern>
+    <template>Tugas dari UTS NLP adalah Membuat Ticate atau Jiksi</template>
+  </category>
+  
+  <category>
+    <pattern>Tugas uas nlp</pattern>
+    <template>Tugas UAS NLP adalah melengkapi jiksi yang telah kamu buat pada saat UTS</template>
+  </category>
+  
+  <category>
+    <pattern>Ticate itu apa</pattern>
+    <template>Ticate merupakan Tarumanagara International Conference On The Applications ON Technology And Engineeringt</template>
+  </category>
+  
+  <category>
+    <pattern>Tugas untuk uts yang kamu pilih apa </pattern>
+    <template>Tugas yang aku pilih untuk UTS adalah membuat paper atau jiksi</template>
+  </category>
+  
+  <category>
+    <pattern>Judul dari paper kamu apa</pattern>
+    <template>judul dari paper ku adalah KLASIFIKASI HATE SPEECH PADA INSTANSI PEMERINTAH MENGGUNAKAN METODE FINE – TUNING INDOBERT</template>
+  </category>
+  
+  <category>
+    <pattern>metode apa yang kamu pakai dalam papermu</pattern>
+    <template>metode yang aku pakai dalam paperku adalah FINE TUNING INDOBERT</template>
+  </category>
+  
+  <category>
+    <pattern>Topik apa yang kamu ambil untuk papermu</pattern>
+    <template>Topik yang diambil untuk paperku adalah Hate Speech</template>
+  </category>
+  
+  <category>
+    <pattern>Tujuan dari papermu itu menghasilkan apa</pattern>
+    <template>Tujuan dari paperku ini berfungsi agar mesin dapat membedakan perkataan dari hate speech dalam bahasa Indonesia kepada pemerintah</template>
+  </category>
+  
+  <category>
+    <pattern>kenapa kamu memilih model itu</pattern>
+    <template>Karena model dari Fine Tuning INDOBERT merupakan model Transformasi yang di khususkan untuk bahasa Indonesia agar lebih mudah dalam memproses bahasa Indonesia</template>
+  </category>
+  
+  <category>
+    <pattern>sebutkan semua fromat bab kamu</pattern>
+    <template>BAB 1 Pendahuluan, BAB 2 Landasan Teori, BAB 3 Metode Penelitan, BAB 4 Hasil Dan Pembahasan, BAB 5 Kesimpulan Dan Saran</template>
+  </category>
+  
+   <category>
+    <pattern>Bab manakah yang berisi tentang penjelasan metode yang kamu gunakan</pattern>
+    <template>BAB yang membahas tentang metode yang di pakai di dalam paper adalah BAB 2 Landasan teori dan BAB 3 Metode Penelitian</template>
+  </category>
+  
+   <category>
+    <pattern>Dataset yang kamu miliki dari mana sumbernya</pattern>
+    <template>Sumber daataset yang digunakan berasal dari Keggle dengan judul Multi-label Hate Speech and Abusive Language Classification in Indonesian Twitter</template>
+  </category>
+  
+   <category>
+    <pattern>Siapakah pembuat dataset tersebut </pattern>
+    <template>Ini adalah pembuat dataset tersebut Ibrohim, M. O., & Budi, I</template>
+  </category>
+  
+   <category>
+    <pattern>Tolong jelaskan metode mu</pattern>
+    <template> IndoBERT merupakan model untuk versi Bahasa Indonesia dari model BERT (Bidirectional Encoder Representations from Transformers), yang dilatih menggunakan korpus teks Bahasa Indonesia.
+</template>
+  </category>
+  
+   <category>
+    <pattern>apa itu fine tuning</pattern>
+    <template> Fine-tuning adalah tahap lanjutan setelah pretraining, di mana model dilatih ulang menggunakan dataset yang lebih kecil dan spesifik untuk tugas tertentu </template>
+  </category>
+  
+   <category>
+    <pattern>Apakah metodemu dapat menganalisis sentimen</pattern>
+    <template>Ya metode ini juga dapat digunakan untuk membedakan kalimat netral, positif dan negatif</template>
+  </category>
+  
+   <category>
+    <pattern>Apakah metodemu dapat digunakan untuk mengklasifikasi topik</pattern>
+    <template>Ya model ini dapat mengklasifikasi berbagai bidang misal politik, hiburan, ekonomi dll</template>
+  </category>
+ 
+   <category>
+    <pattern>Apakah modelmu dapat mengekstraksi data</pattern>
+    <template>Ya model ini dapat mengekstraksi data seperti nama orang, alamat, nomor kontak dll</template>
+  </category>
+  
+   <category>
+    <pattern>Sebutkan cara kerja model fine tuning indobert</pattern>
+    <template>Tokenisasi, Encoding, Forward Pass, Loss Calculation, Backward Pass, Update Parameter, Evaluasi, Simpan Model</template>
+  </category>
+  
+   <category>
+    <pattern>apa itu tokenisasi</pattern>
+    <template>Tokenisasi adalah proses mengubah teks jadi token dan ID</template>
+  </category>
+  
+   <category>
+    <pattern>Apa itu encoding</pattern>
+    <template>Encoding merupakan proses menyusun input ID dan attention mask.</template>
+  </category>
+  
+   <category>
+    <pattern>Apa itu forward pass</pattern>
+    <template>Forward Pass adalah proses Input masuk ke model, hasilkan representasi </template>
+  </category>
+  
+   <category>
+    <pattern>Apa itu loss calculation</pattern>
+    <template>Loss Calculation itu adalah Hitung selisih prediksi dan label</template>
+  </category>
+  
+   <category>
+    <pattern>Apa itu backward pass</pattern>
+    <template> Backward Pass berfungsi untuk menghitung gradien untuk perbaikan bobot</template>
+  </category>
+  
+   <category>
+    <pattern>Apa itu update parameter</pattern>
+    <template>Update Parameter berfungsi untuk mengoptimizer ubah bobot model</template>
+  </category>
+  
+   <category>
+    <pattern>Apa itu evaluasi</pattern>
+    <template>Evaluasi adalah proses uji performa dengan data validasi pada model</template>
+  </category>
+  
+   <category>
+    <pattern>Apa itu simpan model</pattern>
+    <template>Simpan Model ini berfungsi agar model siap digunakan untuk prediksi</template>
+  </category>
+  
+   <category>
+    <pattern>Sebutkan semua langkah langkah dalam mencapai tujuanmu </pattern>
+    <template>Persiapan Dataset, Preprocessing Teks, Setup Model, Fine - Tuning, Evaluasi</template>
+  </category>
+  
+   <category>
+    <pattern>Apa yang harus dilakukan di Persiapan Dataset</pattern>
+    <template>Mengumpulkan data seperti mecari data dari berita ataupun dari komentar dan juga bisa mendapatkan dari platform yang open data</template>
+  </category>
+  
+   <category>
+    <pattern>Apa itu preprocessing teks</pattern>
+    <template>Preprocessing teks itu merupakan proses untuk tokenisasi, cleaning untuk mengkonversi teks ke input ID dan attention mask untuk model BERT</template>
+  </category>
+  
+   <category>
+    <pattern>Apa itu setup model </pattern>
+    <template>Setup model dimana model IndoBERT menambahkan layer klasifikasi.
+</template>
+  </category>
+  
+   <category>
+    <pattern>Apa itu evaluasi</pattern>
+    <template>Evaluasi berfungsi untuk menguji performa dengan data validasi.</template>
+  </category>
+  
+   <category>
+    <pattern>Apa itu deployment atau inference</pattern>
+    <template>Ini berfungsi untuk menyimpan model yang telah selesai di evaluasi dan berfungsi untuk menampilkan hasil kepada pengguna ketika pengguna telah menginput data</template>
+  </category>
+  
+  
+</aiml>
